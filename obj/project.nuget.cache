@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "yRI6z7ReuqPM7kPl8/rfAm6+kKjSRFn4FYNBdorWK+BAi1WgSwUMHefQySh8lWCCbs8cDeA7W9GBT8HL4OFlPQ==",
+  "success": true,
+  "projectFilePath": "F:\\Dev\\OpenSource\\xinghai-osc\\usb-notice\\usb-notice.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Administrator\\.nuget\\packages\\system.codedom\\10.0.1\\system.codedom.10.0.1.nupkg.sha512",
+    "C:\\Users\\Administrator\\.nuget\\packages\\system.management\\10.0.1\\system.management.10.0.1.nupkg.sha512"
+  ],
+  "logs": []
+}
